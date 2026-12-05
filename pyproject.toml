@@ -1,7 +1,7 @@
 [project]
 name = "carte"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "aiohttp",
     "aiohttp-jinja2",
@@ -25,7 +25,7 @@ build-backend = "hatchling.build"
 
 
 [tool.mypy]
-python_version = "3.14"
+python_version = "3.15"
 strict = true
 
 # Disallow dynamic typing
